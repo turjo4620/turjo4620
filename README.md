@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=turjo4620&label=Profile%20views&color=0e75b6&style=flat" alt="turjo4620" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=turjo4620" alt="turjo4620" /></a> </p>
+<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=turjo4620" alt="turjo4620" /></a> </p> -->
 
 - 🌱 I’m currently learning **Frontend Development**
 
