@@ -14,7 +14,7 @@
 
 - 🎓 Undergraduate student in **Computer Science and Engineering** at the **Bangladesh University of Engineering and Technology (BUET)**.
 - 🏆 Passionate about **Competitive Programming** and solving complex algorithmic challenges.
-- 💻 My projects include building an full-featured **Online Exam Platform** and developing an interactive **JavaFX Algorithm Visualization Tool**.
+- 💻 My projects include building a full-featured **Online Exam Platform** and developing an interactive **JavaFX Algorithm Visualization Tool**.
 - 🌱 Actively exploring the realms of **Machine Learning, Data Science**, and advanced Java architectures.
 - 📹 Creating educational technical content to make engineering concepts accessible.
 
@@ -41,9 +41,11 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=turjo4620&theme=buefy" alt="Turjo's Profile Summary" />
 </div>
 
+<br />
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=turjo4620&show_icons=true&theme=buefy&hide_border=true&icon_color=0E75B6&title_color=0E75B6&text_color=0E75B6" alt="Turjo's Stable Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=turjo4620&theme=buefy&hide_border=true&background=0D1117&currStreakLabel=0E75B6&fire=0E75B6" alt="Turjo's Current Streak" />
+  <h3 align="center">Contributions</h3>
+  <img src="https://ghchart.rshah.org/0E75B6/turjo4620" alt="Turjo's Contribution Chart" />
 </div>
 
 <br />
@@ -63,9 +65,3 @@
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
 </div>
-
----
-
-<p align="center">
-  <img src="https://gist.githubusercontent.com/turjo4620/b3dfa00c6198f2b7a9f6e522bf0a6566/raw/contribution-grid.svg" />
-</p>
